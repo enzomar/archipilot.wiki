@@ -70,6 +70,12 @@ Ask questions, record decisions, assess risks, generate diagrams, and export to 
 | [[Architecture-Review]] | Automated quality and completeness review with `/review` |
 | [[Confidence-Markers]] | How archipilot flags AI-generated extrapolations with ⚠️ |
 
+### Local LLM / Offline Mode
+
+| Page | Description |
+|------|-------------|
+| [[Local-LLM-Setup]] | Run archipilot with LM Studio, GPT4All, Ollama, or any OpenAI-compatible server |
+
 ### TOGAF Reference
 
 | Page | Description |
